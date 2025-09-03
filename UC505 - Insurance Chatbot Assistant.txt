@@ -1,0 +1,128 @@
+🚀 Prompt for Replit: Insurance Chatbot Assistant
+
+Title: AI-Powered Insurance Chatbot Assistant – Automating Policyholder Support
+
+Objective:
+Build an AI chatbot application that automates customer support for insurance policyholders. The chatbot should answer FAQs, help customers with claims, provide policy details, and reduce wait times. It must have a modern UI, dashboard for admins, and testing features.
+
+🔑 Core Features
+
+User Authentication
+
+Secure login (JWT-based).
+
+Role-based access: User (policyholder) vs Admin (insurance staff).
+
+Chatbot Assistant (AI)
+
+Conversational interface for policyholders.
+
+FAQs: claim process, renewal, premium due date, coverage details.
+
+Policy lookup (fetch details from database).
+
+Escalation to human agent if AI cannot resolve.
+
+Policy Management (Backend)
+
+Store customer policies in a database.
+
+Query by policy number, name, or claim ID.
+
+Update policy status (active, expired, claim in progress).
+
+Dashboard (Admin)
+
+View chatbot usage reports.
+
+Monitor unresolved queries.
+
+Customer satisfaction metrics.
+
+Reports & Analytics
+
+Chat logs download (PDF/Excel).
+
+Common issues summary.
+
+Claim inquiry trends.
+
+🛠️ Tech Stack
+
+Backend: FastAPI + SQLAlchemy + Uvicorn
+
+Frontend: React + TailwindCSS + shadcn UI (chat UI, dashboard)
+
+Database: SQLite/PostgreSQL
+
+AI/Chatbot Engine:
+
+Rule-based fallback for FAQs.
+
+LLM integration (OpenAI API or Hugging Face Transformers) for free-form queries.
+
+Auth & Security: JWT, bcrypt for passwords.
+
+Reports: ReportLab (PDF), Pandas (Excel).
+
+Environment Management: python-dotenv
+
+📱 UI/UX Enhancements
+
+Chat Interface:
+
+Bubble-style chat UI with timestamps.
+
+User and bot avatars.
+
+Typing indicator (...) for chatbot.
+
+Provide me with interactive and better UI interface for the application.
+
+Dashboard:
+
+Sidebar navigation (Chat Logs, Reports, Analytics, Settings).
+
+Graphs (Recharts/Chart.js) for ticket trends.
+
+Dark/Light theme toggle.
+
+✅ Development Approach
+
+Setup Project in Replit
+
+Create requirements.txt with FastAPI, SQLAlchemy, Uvicorn, OpenAI/HuggingFace, TailwindCSS, ReportLab.
+
+Configure .env with API keys (for LLM + DB).
+
+Build Authentication System
+
+User signup/login with JWT.
+
+Role-based access (User/Admin).
+
+Implement Chatbot Core
+
+Rule-based intent detection (FAQs).
+
+AI integration for complex queries.
+
+Save chat history in DB.
+
+Develop UI
+
+Chat screen for policyholders.
+
+Dashboard for admins with reports and charts.
+
+Reports & Analytics
+
+Generate chat reports (PDF/Excel).
+
+Visualize common queries (graphs).
+
+Testing
+
+Unit tests for chatbot logic.
+
+End-to-end test: Login → Ask policy question → Get chatbot response → Generate report.
